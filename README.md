@@ -28,7 +28,7 @@ Getting Started
 
 ## Clone this repository to your local machine:
 
-git clone (https://github.com/DikshaJoshi5639/SecuritySystem.git)
+git clone (https://github.com/nikil-2818/SecuritySystem.git)
 
 Open the project folder in Visual Studio Code.
 
@@ -87,5 +87,5 @@ Passwords are saved in a text file with the following format:
 This project is licensed under the MIT License.
 
 ## Author
-Diksha Joshi
+Nikhil
 
